@@ -1,0 +1,34 @@
+ smart-tabs.demoTabs{
+            --smart-tabs-header-padding:0px;
+            --smart-tab-item-padding:5px;
+            --smart-tab-item-text-transform:capitalize;
+            --smart-item-border-radius:0px;
+            --smart-border-bottom-left-radius:0px;
+            --smart-border-radius:50px;
+            --smart-item-border-top-left-radius:6px;
+            --smart-item-border-top-right-radius:6px;
+            --smart-item-border-bottom-left-radius:0px;
+            --smart-item-border-bottom-right-radius:0px;
+
+
+            --smart-border:1px solid red;
+            --smart-outline:cyan;
+            --smart-font-size:12px;
+            --smart-color:red;
+            --smart-tabs-header-button-size:50px;
+            --smart-primary:transparent;
+            --smart-background: #031a02;
+
+            --smart-surface: #45ad0d;
+            --smart-surface-color: #fcfcfb;
+
+            --smart-ui-state-selected: #031a02;
+
+            --smart-ui-state-color-selected:transparent;
+            --smart-ui-state-border-selected: #1aff00;
+            --smart-ui-state-color-focus: #f6d407;
+            --smart-ui-state-active:red;
+            --smart-ui-state-focus:white;
+
+            color:blueviolet;
+        }
