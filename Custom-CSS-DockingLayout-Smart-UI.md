@@ -53,4 +53,17 @@
 
 			color:blueviolet;
 		}
+/*Menghilangkan margin dan pading, tab didalm docking layout*/
+        smart-tab-item{
+            padding: 0px;
+            margin: 0px;
+        }
+        .smart-window.smart-tabs-window smart-tab-item{
+            padding: 0px;
+            margin: 0px;
+        }
+        smart-tab-item >.smart-container{
+            padding: 0px;
+            margin: 0px;
+        }
 	</style>
