@@ -1,4 +1,5 @@
- smart-tabs.demoTabs{
+``` 
+smart-tabs.demoTabs{
             --smart-tabs-header-padding:0px;
             --smart-tab-item-padding:5px;
             --smart-tab-item-text-transform:capitalize;
@@ -9,7 +10,7 @@
             --smart-item-border-top-right-radius:6px;
             --smart-item-border-bottom-left-radius:0px;
             --smart-item-border-bottom-right-radius:0px;
-
+```
 
             --smart-border:1px solid red;
             --smart-outline:cyan;
