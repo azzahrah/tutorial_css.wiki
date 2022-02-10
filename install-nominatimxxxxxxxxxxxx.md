@@ -1,3 +1,4 @@
+[https://jolthgs.wordpress.com/2021/06/10/how-to-install-nominatim-on-debian-10-with-postgresql-13-and-php-8/](https://jolthgs.wordpress.com/2021/06/10/how-to-install-nominatim-on-debian-10-with-postgresql-13-and-php-8/)
 Install Everything You Need
 Debian 10 x64 (buster) 1 vCPU 1GB / 25GB Disk (NVMe SSD)
 
